@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>canciones</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <style>
+      /* Estilos generales */
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(to bottom, #a3d5ff, #d0eaff);
+        color: #003366;
+      }
+
+      
+      /* Barra de navegación */
+      nav {
+        background-color: #004080;
+        padding: 15px 30px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 16px;
+        transition: color 0.3s ease;
+      }
+
+      nav a:hover {
+        color: #ffd700;
+      }
+
+      /* Contenido principal */
+      .main {
+        text-align: center;
+        padding: 80px 20px;
+      }
+
+      .main h1 {
+        font-size: 3em;
+        margin-bottom: 20px;
+      }
+
+      .main p {
+        font-size: 1.5em;
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      /* Decoración musical */
+      .music-icon {
+        font-size: 60px;
+        margin-bottom: 20px;
+        color: #0059b3;
+      }
+
+      /* Pie de página opcional */
+      footer {
+        text-align: center;
+        padding: 20px;
+        background-color: #003366;
+        color: white;
+        position: fixed;
+        width: 100%;
+        bottom: 0;
+      }
+
+      /* tarjeta */
+      .gallery {
+        padding: 60px 20px;
+        background-color: #e6f2ff;
+        text-align: center;
+      }
+
+      .gallery h2 {
+        font-size: 2em;
+        margin-bottom: 40px;
+        color: #003366;
+      }
+
+      .card-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      .card {
+        background-color: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+        width: 300px;
+        cursor: pointer;
+      }
+
+      .card:hover {
+        transform: scale(1.05);
+      }
+
+      .card img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      
+/*BARRAAAA*/
+.custom-navbar {
+    background-color: #003366 !important; /* azul oscuro más fuerte */
+}
+
+.custom-navbar .nav-link,
+.custom-navbar .navbar-brand {
+    color: white !important;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #bab5ee !important; /* amarillo dorado al pasar el mouse */
+}
+
+
+
+    </style>
+  </head>
+  <body>
+    
+    
+    
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Mon laferte</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+        <a class="nav-link" href="nosotros.html">Nosotros</a>
+        <a class="nav-link" href="mi_musica.html">Mi musica</a>
+        <a class="nav-link" href="contactenos.html">Contáctenos</a>
+        <a class="nav-link" href="quizz.html">Mini quizz</a>
+      </div>
+    </div>
+  </div>
+  </nav>
+
+
+    <!-- Contenido principal -->
+    <section class="main" id="inicio">
+      <div class="music-icon">
+        <i class="fas fa-music"></i>
+      </div>
+      <h1>¡DALE PLAY!</h1>
+      <p>a algunos de sus mas grandes exitos</p>
+
+    </section>
+
+<section class="gallery">
+  <h2>Algunas canciones de Mon Laferte en YouTube</h2>
+  <div class="card-container">
+    <!-- Amárrame -->
+    <a href="https://www.youtube.com/watch?v=Z8DcUVribEg&list=RDZ8DcUVribEg&start_radio=1" target="_blank" class="card" title="Amárrame">
+      <img src="static/img/llorar.png" alt="otra noche - Mon Laferte" />
+    </a>
+
+    <!-- Tu Falta de Querer -->
+    <a href="https://www.youtube.com/watch?v=skyk3T7Hu1g&list=RDskyk3T7Hu1g&start_radio=1" target="_blank" class="card" title="Tu Falta de Querer">
+      <img src="static/img/supermercado.png" alt="supermercado - Mon Laferte" />
+    </a>
+
+    <!-- Mi Buen Amor -->
+    <a href="https://www.youtube.com/watch?v=pmbcl0YN4lg&list=RDpmbcl0YN4lg&start_radio=1" target="_blank" class="card" title="Mi Buen Amor">
+      <img src="static/img/volver.png" alt="volver - Mon Laferte" />
+    </a>
+
+    <!-- Antes de Ti -->
+    <a href="https://www.youtube.com/watch?v=HLra3rC5_mI" target="_blank" class="card" title="Antes de Ti">
+      <img src="static/img/nose.png" alt="amigos - Mon Laferte" />
+    </a>
+  </div>
+</section>
+
+
+
+
+
+    <br />
+    <br />
+
+    <!-- Pie de página opcional -->
+    <footer>© 2025 Mi Música favorita.</footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
+      integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

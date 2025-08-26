@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz Mon Laferte</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #a3d5ff, #d0eaff);
+      color: #003366;
+    }
+
+    nav {
+      background-color: #004080;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    .main {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .main h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+    }
+
+    .main p {
+      font-size: 1.5em;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .quiz-section {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 30px;
+      background-color: #ffffffcc;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .question {
+      margin-bottom: 20px;
+    }
+
+    .question h5 {
+      margin-bottom: 10px;
+    }
+
+    .quiz-section button {
+      margin-top: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #003366;
+      color: white;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+
+    .custom-navbar {
+      background-color: #003366 !important;
+    }
+
+    .custom-navbar .nav-link,
+    .custom-navbar .navbar-brand {
+      color: white !important;
+    }
+
+    .custom-navbar .nav-link:hover {
+      color: #bab5ee !important;
+    }
+
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Mon laferte</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link" href="index.html">Inicio</a>
+        <a class="nav-link" href="nosotros.html">Nosotros</a>
+        <a class="nav-link" href="mi_musica.html">Mi música</a>
+        <a class="nav-link" href="contactenos.html">Contáctenos</a>
+        <a class="nav-link" href="quizz.html">Mini quizz</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="main">
+  <h1>Quiz: ¿Cuánto sabes sobre Mon Laferte?</h1>
+  <p>Selecciona la respuesta correcta para cada pregunta. Al final, haz clic en "Enviar" para ver tu resultado.</p>
+</section>
+
+<section class="quiz-section container">
+  <form id="quizForm">
+
+    <!-- Pregunta 1 -->
+    <div class="question">
+      <h5>1. ¿Cuál es el nombre real de Mon Laferte?</h5>
+      <div><input type="radio" name="q1" value="c"> Norma Monserrat Bustamante Laferte</div>
+      <div><input type="radio" name="q1" value="a"> Monserrat Bustamante</div>
+      <div><input type="radio" name="q1" value="b"> Mon Laferte</div>
+      <div><input type="radio" name="q1" value="d"> María Fernanda Bustamante</div>
+    </div>
+
+    <!-- Pregunta 2 -->
+    <div class="question">
+      <h5>2. ¿En qué país nació Mon Laferte?</h5>
+      <div><input type="radio" name="q2" value="b"> Chile</div>
+      <div><input type="radio" name="q2" value="a"> México</div>
+      <div><input type="radio" name="q2" value="c"> España</div>
+      <div><input type="radio" name="q2" value="d"> Argentina</div>
+    </div>
+
+    <!-- Pregunta 3 -->
+    <div class="question">
+      <h5>3. ¿Qué programa la hizo conocida?</h5>
+      <div><input type="radio" name="q3" value="a"> Rojo: Fama Contrafama</div>
+      <div><input type="radio" name="q3" value="b"> La Voz</div>
+      <div><input type="radio" name="q3" value="c"> Factor X</div>
+      <div><input type="radio" name="q3" value="d"> Latin American Idol</div>
+    </div>
+
+    <!-- Pregunta 4 -->
+    <div class="question">
+      <h5>4. ¿En qué año salió el álbum "La Trenza"?</h5>
+      <div><input type="radio" name="q4" value="c"> 2017</div>
+      <div><input type="radio" name="q4" value="a"> 2015</div>
+      <div><input type="radio" name="q4" value="b"> 2021</div>
+      <div><input type="radio" name="q4" value="d"> 2010</div>
+    </div>
+
+    <!-- Pregunta 5 -->
+    <div class="question">
+      <h5>5. ¿Cuál es uno de sus grandes éxitos?</h5>
+      <div><input type="radio" name="q5" value="b"> Tu falta de querer</div>
+      <div><input type="radio" name="q5" value="a"> La Llorona</div>
+      <div><input type="radio" name="q5" value="c"> Eres para mí</div>
+      <div><input type="radio" name="q5" value="d"> Despacito</div>
+    </div>
+
+    <!-- Pregunta 6 -->
+    <div class="question">
+      <h5>6. ¿Qué estilo predomina en su música?</h5>
+      <div><input type="radio" name="q6" value="b"> Rock alternativo y bolero</div>
+      <div><input type="radio" name="q6" value="a"> Electrónica</div>
+      <div><input type="radio" name="q6" value="c"> Reggaetón</div>
+      <div><input type="radio" name="q6" value="d"> Jazz fusión</div>
+    </div>
+
+    <!-- Pregunta 7 -->
+    <div class="question">
+      <h5>7. ¿Dónde vive actualmente (2024)?</h5>
+      <div><input type="radio" name="q7" value="c"> México</div>
+      <div><input type="radio" name="q7" value="a"> Chile</div>
+      <div><input type="radio" name="q7" value="b"> Colombia</div>
+      <div><input type="radio" name="q7" value="d"> Estados Unidos</div>
+    </div>
+
+    <!-- Pregunta 8 -->
+    <div class="question">
+      <h5>8. ¿Qué instrumento toca?</h5>
+      <div><input type="radio" name="q8" value="b"> Guitarra</div>
+      <div><input type="radio" name="q8" value="a"> Saxofón</div>
+      <div><input type="radio" name="q8" value="c"> Violín</div>
+      <div><input type="radio" name="q8" value="d"> Bajo</div>
+    </div>
+
+    <!-- Pregunta 9 -->
+    <div class="question">
+      <h5>9. ¿Qué artista colaboró con ella en "Mi buen amor"?</h5>
+      <div><input type="radio" name="q9" value="b"> Enrique Bunbury</div>
+      <div><input type="radio" name="q9" value="a"> Luis Miguel</div>
+      <div><input type="radio" name="q9" value="c"> Juan Gabriel</div>
+      <div><input type="radio" name="q9" value="d"> Alejandro Fernández</div>
+    </div>
+
+    <!-- Pregunta 10 -->
+    <div class="question">
+      <h5>10. ¿Qué más hace además de música?</h5>
+      <div><input type="radio" name="q10" value="c"> Es artista visual/pintora</div>
+      <div><input type="radio" name="q10" value="a"> Es chef profesional</div>
+      <div><input type="radio" name="q10" value="b"> Actriz de novelas</div>
+      <div><input type="radio" name="q10" value="d"> Diseñadora de modas</div>
+    </div>
+
+    <button type="button" class="btn btn-primary" onclick="calcularResultado()">Enviar</button>
+    <div id="resultado" class="mt-4 fw-bold fs-5 text-center"></div>
+  </form>
+</section>
+<br>
+<br><br><br>
+<footer>
+  © 2025 Mi Música favorita.
+</footer>
+
+
+<script>
+function calcularResultado() {
+  const respuestasCorrectas = {
+    q1: "c",
+    q2: "b",
+    q3: "a",
+    q4: "c",
+    q5: "b",
+    q6: "b",
+    q7: "c",
+    q8: "b",
+    q9: "b",
+    q10: "c"
+  };
+
+  let score = 0;
+
+  // Limpiar estilos previos
+  document.querySelectorAll('.question').forEach(q => {
+    q.querySelectorAll('input').forEach(input => {
+      input.parentElement.style.color = ""; // reset color
+      input.parentElement.style.fontWeight = "";
+    });
+  });
+
+  for (let pregunta in respuestasCorrectas) {
+    const opciones = document.getElementsByName(pregunta);
+    let seleccionada = null;
+
+    opciones.forEach(opcion => {
+      if (opcion.checked) {
+        seleccionada = opcion;
+      }
+
+      // Marcar la correcta
+      if (opcion.value === respuestasCorrectas[pregunta]) {
+        opcion.parentElement.style.color = "green";
+        opcion.parentElement.style.fontWeight = "bold";
+      }
+    });
+
+    // Si la seleccionada está errónea, márcala en rojo
+    if (seleccionada && seleccionada.value !== respuestasCorrectas[pregunta]) {
+      seleccionada.parentElement.style.color = "red";
+      seleccionada.parentElement.style.fontWeight = "bold";
+    }
+
+    // Aumentar puntaje si es correcta
+    if (seleccionada && seleccionada.value === respuestasCorrectas[pregunta]) {
+      score++;
+    }
+  }
+
+  document.getElementById("resultado").innerHTML = `
+    <p class="text-dark">Obtuviste <strong>${score}</strong> de 10 respuestas correctas.</p>
+    <p class="text-muted">Las respuestas correctas están en <span style="color:green;"><strong>verde</strong></span>, y las incorrectas que seleccionaste están en <span style="color:red;"><strong>rojo</strong></span>.</p>
+  `;
+}
+</script>
+
+</body>
+</html>
